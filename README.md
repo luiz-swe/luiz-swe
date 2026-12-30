@@ -8,7 +8,7 @@
   <table>
     <tr>
       <td align="center">
-        <img height="150" src="https://raw.githubusercontent.com/luiz-swe/luiz-swe/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=gruvbox&locale=en&hide_border=false&order=1" alt="stats graph" />
+        <img height="150" src="https://github-readme-stats.vercel.app/api?username=luiz-swe&show_icons=true&theme=gruvbox&include_all_commits=true&hide_border=false" alt="stats graph" />
       </td>
       <td align="center">
         <img height="150" src="https://raw.githubusercontent.com/luiz-swe/luiz-swe/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=gruvbox&hide_border=false&order=2" alt="languages graph" />
