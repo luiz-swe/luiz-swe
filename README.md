@@ -4,18 +4,11 @@
 
 <h2 align="center">Hi 👋! I'm Luiz Otávio, a Back-end Java Developer from Brazil</h2>
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img height="150" src="https://github-readme-stats-fast.vercel.app/api?username=luiz-swe&show_icons=true&theme=gruvbox&include_all_commits=true&hide_border=false" alt="stats graph" />
-      </td>
-      <td align="center">
-        <img height="150" src="https://raw.githubusercontent.com/luiz-swe/luiz-swe/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=gruvbox&hide_border=false&order=2" alt="languages graph" />
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <img height="150" src="https://github-readme-stats-fast.vercel.app/api?username=luiz-swe&show_icons=true&theme=gruvbox&include_all_commits=true&hide_border=true" alt="stats graph" />
+  &nbsp;&nbsp;
+  <img height="150" src="https://raw.githubusercontent.com/luiz-swe/luiz-swe/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=gruvbox&hide_border=true&order=2" alt="languages graph" />
+</p>
 
 <br/>
 
@@ -72,19 +65,12 @@
 
 <br/>
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" valign="middle">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luiz-swe/luiz-swe/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luiz-swe/luiz-swe/pacman-output/pacman-contribution-graph.svg?game=pacman">
-          <img alt="pacman contribution graph" width="580" src="https://raw.githubusercontent.com/luiz-swe/luiz-swe/pacman-output/pacman-contribution-graph.svg?game=pacman">
-        </picture>
-      </td>
-      <td align="center" valign="middle">
-        <img width="180" src="https://media.giphy.com/media/78XCFBGOlS6keY1Bil/giphy.gif" />
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luiz-swe/luiz-swe/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luiz-swe/luiz-swe/pacman-output/pacman-contribution-graph.svg?game=pacman">
+    <img alt="pacman contribution graph" width="580" src="https://raw.githubusercontent.com/luiz-swe/luiz-swe/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  </picture>
+  &nbsp;&nbsp;
+  <img width="180" src="https://media.giphy.com/media/78XCFBGOlS6keY1Bil/giphy.gif" />
+</p>
