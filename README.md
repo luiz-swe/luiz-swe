@@ -69,8 +69,8 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luiz-swe/luiz-swe/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luiz-swe/luiz-swe/pacman-output/pacman-contribution-graph.svg?game=pacman">
-    <img alt="pacman contribution graph" height="135" src="https://raw.githubusercontent.com/luiz-swe/luiz-swe/pacman-output/pacman-contribution-graph.svg?game=pacman">
+    <img alt="pacman contribution graph" width="660" src="https://raw.githubusercontent.com/luiz-swe/luiz-swe/pacman-output/pacman-contribution-graph.svg?game=pacman">
   </picture>
   &nbsp;&nbsp;
-  <img height="135" src="https://media.giphy.com/media/78XCFBGOlS6keY1Bil/giphy.gif" />
+  <img width="120" src="https://media.giphy.com/media/78XCFBGOlS6keY1Bil/giphy.gif" />
 </p>
